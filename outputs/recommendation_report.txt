@@ -1,0 +1,8 @@
+E-COMMERCE PRODUCT RECOMMENDATION REPORT
+==================================================
+
+Sports T-Shirt (Score: 143.0)
+Jacket (Score: 116.0)
+Track Pants (Score: 115.0)
+Data Structures Book (Score: 49.0)
+Mechanical Keyboard (Score: 48.0)

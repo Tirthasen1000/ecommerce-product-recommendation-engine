@@ -1,0 +1,13 @@
+product_id,name,category,rating
+101,Gaming Mouse,Electronics,4.6
+102,Mechanical Keyboard,Electronics,4.8
+103,Gaming Headset,Electronics,4.7
+104,Laptop Stand,Electronics,4.5
+105,USB Hub,Electronics,4.2
+201,Running Shoes,Fashion,4.4
+202,Sports T-Shirt,Fashion,4.3
+203,Track Pants,Fashion,4.5
+204,Jacket,Fashion,4.6
+301,Data Structures Book,Books,4.9
+302,Python Programming,Books,4.8
+303,Algorithms Handbook,Books,4.7
